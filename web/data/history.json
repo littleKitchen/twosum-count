@@ -1,6 +1,6 @@
 {
   "source": "https://leetcode.com/problems/two-sum/",
-  "updatedAt": "2026-12-30T22:07:14.026Z",
+  "updatedAt": "2026-12-31T10:59:20.566Z",
   "observations": [
     {
       "hour": "2026-10-13T18:00:00.000Z",
@@ -3593,6 +3593,11 @@
       "hour": "2026-12-30T22:00:00.000Z",
       "capturedAt": "2026-12-30T22:07:14.026Z",
       "count": 463
+    },
+    {
+      "hour": "2026-12-31T10:00:00.000Z",
+      "capturedAt": "2026-12-31T10:59:20.566Z",
+      "count": 552
     }
   ]
 }
